@@ -1,0 +1,58 @@
+body,html{
+height: 100%;
+width: 100%;
+
+font-weight: 500;
+font-family: fantasy;
+background: url(background2.jpg) no-repeat center center fixed; 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+
+}
+ hr{
+  border-color:rgb(170, 61, 22);
+  border-width: 5px;
+  max-width: 30px;
+ height: 100%;
+ width: 100%;
+
+ }
+.buffer{
+  height: 5rem;
+}
+
+.btn-xl{
+  font-style: italic;
+ padding: 20px,40px;
+ border:5px solid rgb(58, 20, 6);
+
+
+}
+.btn{
+font-weight: 300;
+border-radius: 600px;
+text-transform: uppercase;
+tra
+
+}
+h1{
+  background-color: rgba(201, 184, 165,0.1);
+  text-transform: uppercase;
+  font-color:white;
+  
+}
+.btn-primary{
+background-color: rgb(58, 20, 6);
+
+}
+.btn-primary:hover{
+  background-color: rgb(179, 110, 7);
+  border-width: 4px;
+  border: 6px rgb(179, 110, 7); ;
+}
+h1{
+
+  color: antiquewhite;
+}
